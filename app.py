@@ -171,7 +171,17 @@ try:
             st.altair_chart(ship_chart, use_container_width=True)
 
 
+    # Summary
+    st.header("Summary")
+    st.write(("""
+The Superstore generated $2.297,200 in total sales and $286,397 in total profit"
+"A total of 9994 orders were placed by 793 customers"
+"Sales showed an upward trend from 2014 to 2017 with the highest sales recorded in 2017"
+"California was the top-performing state in terms of profitability"
+"Standard class had the longest average shipping time"""))
+
 
 
 except Exception as e:
-    st.exception(e) 
+    st.exception(e)
+
